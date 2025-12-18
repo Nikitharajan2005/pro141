@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikitha N | Portfolio</title>
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.55;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 12px 20px;   /* reduced */
+}
+
+/* HEADER */
+header {
+    background: #6b2c4f;
+    color: #fff;
+    padding: 28px 20px;   /* reduced */
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 2px;
+}
+
+header h3 {
+    font-weight: normal;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+header p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+}
+
+/* NAV */
+nav {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 6px 14px;   /* reduced */
+}
+
+nav ul li a {
+    color: #6b2c4f;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* SECTIONS — VERY SMALL GAP */
+section {
+    padding: 14px 0;   /* KEY CHANGE */
+}
+
+section h2 {
+    text-align: center;
+    font-size: 22px;
+    color: #6b2c4f;
+    margin-bottom: 8px;  /* KEY CHANGE */
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    padding: 16px;     /* reduced */
+    margin-bottom: 10px; /* reduced */
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    font-size: 14px;
+}
+
+/* EDUCATION */
+.edu span {
+    float: right;
+    font-weight: bold;
+    color: #6b2c4f;
+    font-size: 13px;
+}
+
+/* SKILLS */
+.skills {
+    text-align: center;
+}
+
+.skills span {
+    display: inline-block;
+    background: #6b2c4f;
+    color: #fff;
+    padding: 5px 10px;
+    margin: 4px;
+    border-radius: 16px;
+    font-size: 13px;
+}
+
+/* PROJECTS */
+.project h3 {
+    font-size: 15px;
+    margin-bottom: 3px;
+    color: #6b2c4f;
+}
+
+/* CONTACT */
+.contact p {
+    text-align: center;
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    background: #6b2c4f;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .edu span {
+        float: none;
+        display: block;
+        margin-top: 3px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nikitha N</h1>
+    <h3>Pre-Final Year CSE Student | Aspiring Full Stack Developer</h3>
+    <p>Focused on web development, problem solving, and building practical applications.</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="card">
+            Motivated Computer Science Engineering student with interest in
+            full stack development and real-world problem solving.
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <div class="container">
+        <h2>Education</h2>
+
+        <div class="card edu">
+            <strong>B.E. Computer Science Engineering</strong>
+            <span>2023 – 2027</span><br>
+            Mepco Schlenk Engineering College<br>
+            CGPA: 7.9
+        </div>
+
+        <div class="card edu">
+            <strong>Higher Secondary Education</strong>
+            <span>2022 – 2023</span><br>
+            Sambavaratham Matric Higher Secondary School<br>
+            Percentage: 86%
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="card skills">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            <span>Python</span><span>Java</span><span>C++</span>
+            <span>SQL</span><span>MySQL</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+
+        <div class="card project">
+            <h3>Online Food Ordering System</h3>
+            Web application for menu browsing, ordering, and online payments.
+        </div>
+
+        <div class="card project">
+            <h3>Vehicle Tracking System</h3>
+            Real-time vehicle monitoring using GPS and GSM.
+        </div>
+
+        <div class="card project">
+            <h3>Event Management System</h3>
+            Platform for event registration and scheduling.
+        </div>
+    </div>
+</section>
+
+<section id="certifications">
+    <div class="container">
+        <h2>Certifications</h2>
+        <div class="card">
+            <ul>
+                <li>NPTEL – Programming in Modern C++</li>
+                <li>NPTEL – Competitive Programming</li>
+                <li>IEEE – English for Technical Professionals</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+        <div class="card contact">
+            <p>📞 9894698625</p>
+            <p>✉️ nikithanagarajan@gmail.com</p>
+            <p>📍 Madurai, Tamil Nadu</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Nikitha N
+</footer>
+
+</body>
+</html>
